@@ -1,0 +1,12 @@
+$ curl -s -w '\nHTTP %{http_code}\n' http://localhost:3000/api/customers
+{"error":"Unauthorized"}
+HTTP 401
+
+$ curl -s -w '\nHTTP %{http_code}\n' -H 'Cookie: session=admin' http://localhost:3000/api/customers
+{"error":"Unauthorized"}
+HTTP 401
+
+$ curl -s -w '\nHTTP %{http_code}\n' -H 'x-middleware-subrequest: middleware:middleware:middleware:middleware:middleware' http://localhost:3000/api/customers
+{"error":"Unauthorized"}
+HTTP 401
+
