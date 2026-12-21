@@ -3,3 +3,6 @@ node_modules/
 .env*
 .vercel/
 !.env.example
+A4_report.docx
+A4_*.pdf
+/*.png

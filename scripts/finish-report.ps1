@@ -25,7 +25,7 @@ try {
       $img = $doc.InlineShapes.AddPicture($pics[$key], $false, $true, $range)
       $img.LockAspectRatio = -1
       if ($img.Width -gt 400) { $img.Width = 400 }
-      if ($img.Height -gt 170) { $img.Height = 170 }
+      if ($img.Height -gt 150) { $img.Height = 150 }
     }
   }
   $doc.ExportAsFixedFormat($pdf, 17)
