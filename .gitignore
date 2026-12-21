@@ -6,3 +6,6 @@ node_modules/
 A4_report.docx
 A4_*.pdf
 /*.png
+
+.vercel
+.env*
